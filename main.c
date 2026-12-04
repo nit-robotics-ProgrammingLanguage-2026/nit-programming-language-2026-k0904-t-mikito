@@ -1,22 +1,22 @@
 #include <stdio.h>
 int main(void){
-    char num[100];
+    char text[100];
     
-    scanf("%s",num);
+    scanf("%s",text);
     
-    for(int i=0;num[i]!='\0';i++){
+    for(int index=0;text[index]!='\0';index++){
         
-        if(num[i]>='a'&&num[i]<='z'){
-           num[i]-=32;
+        if(text[index]>='a'&&text[index]<='z'){
+           text[index]-=32;
     
         }
         /*大文字の（'A～Z'）から32を引いて、対応する小文字（'A～Z'）に変換*/
-        else if(num[i]>='A'&&num[i]<='Z'){
-            num[i]+=32;
+        else if(text[index]>='A'&&text[index]<='Z'){
+            text[index]+=32;
         }
     }
     /*大文字と小文字を反転させた文字を出力*/
-    printf("%s",num);
+    printf("%s",text);
     
     return 0;
 }
